@@ -161,6 +161,7 @@ hl.config({
   render = {
     direct_scanout = 2,
     new_render_scheduling = true,
+    cm_auto_hdr = 0,
   },
   ecosystem = {
     no_donation_nag = true, -- already a hyperks enjoyer ;)

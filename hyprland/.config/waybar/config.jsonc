@@ -25,8 +25,9 @@
     "exec": "ai-usagebar --vendor anthropic --format '{session_pct}% {session_reset} / {weekly_pct}% {weekly_reset}'",
     "exec-if": "which ai-usagebar",
     "return-type": "json",
-    "interval": 300,
-    "tooltip": true
+    "interval": 120,
+    "tooltip": true,
+    "on-click": ""
   },
   "group/usage": {
     "orientation": "inherit",
